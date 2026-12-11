@@ -1,0 +1,68 @@
+{
+  "id": "mirror-of-soul",
+  "compositionId": "MirrorOfSoul",
+  "title": "Mirror of Soul - Manifesting Without a Magic Number",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audioPath": "audio/mirror-of-soul/meditative-bed.wav",
+  "narration": [
+    {
+      "file": "audio/generated-videos/mirror-of-soul/scene-1.mp3",
+      "from": 0,
+      "durationInFrames": 799,
+      "playbackRate": 1.1,
+      "preservePitch": true
+    },
+    {
+      "file": "audio/generated-videos/mirror-of-soul/scene-2.mp3",
+      "from": 799,
+      "durationInFrames": 814,
+      "playbackRate": 1.1,
+      "preservePitch": true
+    },
+    {
+      "file": "audio/generated-videos/mirror-of-soul/scene-3.mp3",
+      "from": 1613,
+      "durationInFrames": 900,
+      "playbackRate": 1.1,
+      "preservePitch": true
+    },
+    {
+      "file": "audio/generated-videos/mirror-of-soul/scene-4.mp3",
+      "from": 2513,
+      "durationInFrames": 642,
+      "playbackRate": 1.1,
+      "preservePitch": true
+    },
+    {
+      "file": "audio/generated-videos/mirror-of-soul/scene-5.mp3",
+      "from": 3155,
+      "durationInFrames": 459,
+      "playbackRate": 1.1,
+      "preservePitch": true
+    },
+    {
+      "file": "audio/generated-videos/mirror-of-soul/scene-6.mp3",
+      "from": 3614,
+      "durationInFrames": 989,
+      "playbackRate": 1.1,
+      "preservePitch": true
+    },
+    {
+      "file": "audio/generated-videos/mirror-of-soul/scene-7.mp3",
+      "from": 4603,
+      "durationInFrames": 862,
+      "playbackRate": 1.1,
+      "preservePitch": true
+    },
+    {
+      "file": "audio/generated-videos/mirror-of-soul/scene-8.mp3",
+      "from": 5465,
+      "durationInFrames": 666,
+      "playbackRate": 1.1,
+      "preservePitch": true
+    }
+  ],
+  "transitionDurationInFrames": 12
+}

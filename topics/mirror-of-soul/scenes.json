@@ -1,0 +1,58 @@
+[
+  {
+    "id": "scene-1",
+    "durationInFrames": 799,
+    "visualKey": "image",
+    "image": "generated-videos/mirror-of-soul/scene-1.png",
+    "imageZoom": 1.22
+  },
+  {
+    "id": "scene-2",
+    "durationInFrames": 814,
+    "visualKey": "image",
+    "image": "generated-videos/mirror-of-soul/scene-2.png",
+    "imageZoom": 1.22
+  },
+  {
+    "id": "scene-3",
+    "durationInFrames": 900,
+    "visualKey": "image",
+    "image": "generated-videos/mirror-of-soul/scene-3.png",
+    "imageZoom": 1.22
+  },
+  {
+    "id": "scene-4",
+    "durationInFrames": 642,
+    "visualKey": "image",
+    "image": "generated-videos/mirror-of-soul/scene-4.png",
+    "imageZoom": 1.22
+  },
+  {
+    "id": "scene-5",
+    "durationInFrames": 459,
+    "visualKey": "image",
+    "image": "generated-videos/mirror-of-soul/scene-5.png",
+    "imageZoom": 1.22
+  },
+  {
+    "id": "scene-6",
+    "durationInFrames": 989,
+    "visualKey": "image",
+    "image": "generated-videos/mirror-of-soul/scene-6.png",
+    "imageZoom": 1.22
+  },
+  {
+    "id": "scene-7",
+    "durationInFrames": 862,
+    "visualKey": "image",
+    "image": "generated-videos/mirror-of-soul/scene-7.png",
+    "imageZoom": 1.22
+  },
+  {
+    "id": "scene-8",
+    "durationInFrames": 666,
+    "visualKey": "image",
+    "image": "generated-videos/mirror-of-soul/scene-8.png",
+    "imageZoom": 1.22
+  }
+]

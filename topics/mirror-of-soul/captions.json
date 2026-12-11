@@ -1,0 +1,3208 @@
+{
+  "scene-1": [
+    {
+      "startFrame": 3,
+      "durationInFrames": 37,
+      "text": "Have you ever sat down to",
+      "words": [
+        {
+          "text": "Have",
+          "startFrame": 3,
+          "durationInFrames": 4
+        },
+        {
+          "text": "you",
+          "startFrame": 7,
+          "durationInFrames": 2
+        },
+        {
+          "text": "ever",
+          "startFrame": 9,
+          "durationInFrames": 7
+        },
+        {
+          "text": "sat",
+          "startFrame": 17,
+          "durationInFrames": 8
+        },
+        {
+          "text": "down",
+          "startFrame": 26,
+          "durationInFrames": 10
+        },
+        {
+          "text": "to",
+          "startFrame": 37,
+          "durationInFrames": 3
+        }
+      ]
+    },
+    {
+      "startFrame": 40,
+      "durationInFrames": 32,
+      "text": "set a financial goal...",
+      "words": [
+        {
+          "text": "set",
+          "startFrame": 40,
+          "durationInFrames": 4
+        },
+        {
+          "text": "a",
+          "startFrame": 45,
+          "durationInFrames": 2
+        },
+        {
+          "text": "financial",
+          "startFrame": 48,
+          "durationInFrames": 14
+        },
+        {
+          "text": "goal...",
+          "startFrame": 64,
+          "durationInFrames": 8
+        }
+      ]
+    },
+    {
+      "startFrame": 85,
+      "durationInFrames": 68,
+      "text": "and felt completely blank when people",
+      "words": [
+        {
+          "text": "and",
+          "startFrame": 85,
+          "durationInFrames": 3
+        },
+        {
+          "text": "felt",
+          "startFrame": 90,
+          "durationInFrames": 8
+        },
+        {
+          "text": "completely",
+          "startFrame": 99,
+          "durationInFrames": 20
+        },
+        {
+          "text": "blank",
+          "startFrame": 123,
+          "durationInFrames": 14
+        },
+        {
+          "text": "when",
+          "startFrame": 140,
+          "durationInFrames": 4
+        },
+        {
+          "text": "people",
+          "startFrame": 145,
+          "durationInFrames": 8
+        }
+      ]
+    },
+    {
+      "startFrame": 154,
+      "durationInFrames": 39,
+      "text": "told you to pick an exact",
+      "words": [
+        {
+          "text": "told",
+          "startFrame": 154,
+          "durationInFrames": 7
+        },
+        {
+          "text": "you",
+          "startFrame": 161,
+          "durationInFrames": 3
+        },
+        {
+          "text": "to",
+          "startFrame": 165,
+          "durationInFrames": 3
+        },
+        {
+          "text": "pick",
+          "startFrame": 169,
+          "durationInFrames": 4
+        },
+        {
+          "text": "an",
+          "startFrame": 173,
+          "durationInFrames": 4
+        },
+        {
+          "text": "exact",
+          "startFrame": 177,
+          "durationInFrames": 16
+        }
+      ]
+    },
+    {
+      "startFrame": 194,
+      "durationInFrames": 101,
+      "text": "number? One million dollars. One crore.",
+      "words": [
+        {
+          "text": "number?",
+          "startFrame": 194,
+          "durationInFrames": 9
+        },
+        {
+          "text": "One",
+          "startFrame": 228,
+          "durationInFrames": 4
+        },
+        {
+          "text": "million",
+          "startFrame": 234,
+          "durationInFrames": 9
+        },
+        {
+          "text": "dollars.",
+          "startFrame": 244,
+          "durationInFrames": 16
+        },
+        {
+          "text": "One",
+          "startFrame": 276,
+          "durationInFrames": 4
+        },
+        {
+          "text": "crore.",
+          "startFrame": 284,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "startFrame": 310,
+      "durationInFrames": 63,
+      "text": "Five crore. We're told that if",
+      "words": [
+        {
+          "text": "Five",
+          "startFrame": 310,
+          "durationInFrames": 9
+        },
+        {
+          "text": "crore.",
+          "startFrame": 321,
+          "durationInFrames": 10
+        },
+        {
+          "text": "We're",
+          "startFrame": 353,
+          "durationInFrames": 5
+        },
+        {
+          "text": "told",
+          "startFrame": 359,
+          "durationInFrames": 7
+        },
+        {
+          "text": "that",
+          "startFrame": 366,
+          "durationInFrames": 4
+        },
+        {
+          "text": "if",
+          "startFrame": 370,
+          "durationInFrames": 3
+        }
+      ]
+    },
+    {
+      "startFrame": 373,
+      "durationInFrames": 43,
+      "text": "we don't write down a specific",
+      "words": [
+        {
+          "text": "we",
+          "startFrame": 373,
+          "durationInFrames": 4
+        },
+        {
+          "text": "don't",
+          "startFrame": 378,
+          "durationInFrames": 7
+        },
+        {
+          "text": "write",
+          "startFrame": 385,
+          "durationInFrames": 6
+        },
+        {
+          "text": "down",
+          "startFrame": 392,
+          "durationInFrames": 6
+        },
+        {
+          "text": "a",
+          "startFrame": 399,
+          "durationInFrames": 1
+        },
+        {
+          "text": "specific",
+          "startFrame": 402,
+          "durationInFrames": 14
+        }
+      ]
+    },
+    {
+      "startFrame": 418,
+      "durationInFrames": 35,
+      "text": "figure on a piece of paper,",
+      "words": [
+        {
+          "text": "figure",
+          "startFrame": 418,
+          "durationInFrames": 8
+        },
+        {
+          "text": "on",
+          "startFrame": 427,
+          "durationInFrames": 3
+        },
+        {
+          "text": "a",
+          "startFrame": 430,
+          "durationInFrames": 1
+        },
+        {
+          "text": "piece",
+          "startFrame": 432,
+          "durationInFrames": 7
+        },
+        {
+          "text": "of",
+          "startFrame": 439,
+          "durationInFrames": 3
+        },
+        {
+          "text": "paper,",
+          "startFrame": 443,
+          "durationInFrames": 10
+        }
+      ]
+    },
+    {
+      "startFrame": 464,
+      "durationInFrames": 36,
+      "text": "the universe won't know what to",
+      "words": [
+        {
+          "text": "the",
+          "startFrame": 464,
+          "durationInFrames": 3
+        },
+        {
+          "text": "universe",
+          "startFrame": 469,
+          "durationInFrames": 13
+        },
+        {
+          "text": "won't",
+          "startFrame": 483,
+          "durationInFrames": 5
+        },
+        {
+          "text": "know",
+          "startFrame": 489,
+          "durationInFrames": 3
+        },
+        {
+          "text": "what",
+          "startFrame": 492,
+          "durationInFrames": 4
+        },
+        {
+          "text": "to",
+          "startFrame": 497,
+          "durationInFrames": 3
+        }
+      ]
+    },
+    {
+      "startFrame": 500,
+      "durationInFrames": 89,
+      "text": "send us. So we force a",
+      "words": [
+        {
+          "text": "send",
+          "startFrame": 500,
+          "durationInFrames": 8
+        },
+        {
+          "text": "us.",
+          "startFrame": 509,
+          "durationInFrames": 6
+        },
+        {
+          "text": "So",
+          "startFrame": 564,
+          "durationInFrames": 4
+        },
+        {
+          "text": "we",
+          "startFrame": 568,
+          "durationInFrames": 4
+        },
+        {
+          "text": "force",
+          "startFrame": 574,
+          "durationInFrames": 12
+        },
+        {
+          "text": "a",
+          "startFrame": 587,
+          "durationInFrames": 2
+        }
+      ]
+    },
+    {
+      "startFrame": 590,
+      "durationInFrames": 48,
+      "text": "number. We stare at it.",
+      "words": [
+        {
+          "text": "number.",
+          "startFrame": 590,
+          "durationInFrames": 10
+        },
+        {
+          "text": "We",
+          "startFrame": 611,
+          "durationInFrames": 5
+        },
+        {
+          "text": "stare",
+          "startFrame": 618,
+          "durationInFrames": 7
+        },
+        {
+          "text": "at",
+          "startFrame": 626,
+          "durationInFrames": 4
+        },
+        {
+          "text": "it.",
+          "startFrame": 631,
+          "durationInFrames": 7
+        }
+      ]
+    },
+    {
+      "startFrame": 654,
+      "durationInFrames": 27,
+      "text": "And deep down...",
+      "words": [
+        {
+          "text": "And",
+          "startFrame": 654,
+          "durationInFrames": 6
+        },
+        {
+          "text": "deep",
+          "startFrame": 660,
+          "durationInFrames": 8
+        },
+        {
+          "text": "down...",
+          "startFrame": 670,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "startFrame": 700,
+      "durationInFrames": 35,
+      "text": "it doesn't feel real.",
+      "words": [
+        {
+          "text": "it",
+          "startFrame": 700,
+          "durationInFrames": 3
+        },
+        {
+          "text": "doesn't",
+          "startFrame": 704,
+          "durationInFrames": 8
+        },
+        {
+          "text": "feel",
+          "startFrame": 714,
+          "durationInFrames": 7
+        },
+        {
+          "text": "real.",
+          "startFrame": 723,
+          "durationInFrames": 12
+        }
+      ]
+    },
+    {
+      "startFrame": 750,
+      "durationInFrames": 46,
+      "text": "It just feels like pressure.",
+      "words": [
+        {
+          "text": "It",
+          "startFrame": 750,
+          "durationInFrames": 3
+        },
+        {
+          "text": "just",
+          "startFrame": 754,
+          "durationInFrames": 12
+        },
+        {
+          "text": "feels",
+          "startFrame": 767,
+          "durationInFrames": 9
+        },
+        {
+          "text": "like",
+          "startFrame": 776,
+          "durationInFrames": 6
+        },
+        {
+          "text": "pressure.",
+          "startFrame": 783,
+          "durationInFrames": 13
+        }
+      ]
+    }
+  ],
+  "scene-2": [
+    {
+      "startFrame": 4,
+      "durationInFrames": 56,
+      "text": "Here is a quiet truth that",
+      "words": [
+        {
+          "text": "Here",
+          "startFrame": 4,
+          "durationInFrames": 10
+        },
+        {
+          "text": "is",
+          "startFrame": 15,
+          "durationInFrames": 3
+        },
+        {
+          "text": "a",
+          "startFrame": 18,
+          "durationInFrames": 2
+        },
+        {
+          "text": "quiet",
+          "startFrame": 22,
+          "durationInFrames": 12
+        },
+        {
+          "text": "truth",
+          "startFrame": 36,
+          "durationInFrames": 11
+        },
+        {
+          "text": "that",
+          "startFrame": 52,
+          "durationInFrames": 8
+        }
+      ]
+    },
+    {
+      "startFrame": 61,
+      "durationInFrames": 74,
+      "text": "very few manifestation teachers talk about...",
+      "words": [
+        {
+          "text": "very",
+          "startFrame": 61,
+          "durationInFrames": 9
+        },
+        {
+          "text": "few",
+          "startFrame": 74,
+          "durationInFrames": 6
+        },
+        {
+          "text": "manifestation",
+          "startFrame": 81,
+          "durationInFrames": 23
+        },
+        {
+          "text": "teachers",
+          "startFrame": 105,
+          "durationInFrames": 13
+        },
+        {
+          "text": "talk",
+          "startFrame": 119,
+          "durationInFrames": 6
+        },
+        {
+          "text": "about...",
+          "startFrame": 126,
+          "durationInFrames": 9
+        }
+      ]
+    },
+    {
+      "startFrame": 163,
+      "durationInFrames": 69,
+      "text": "you don't need an arbitrary number",
+      "words": [
+        {
+          "text": "you",
+          "startFrame": 163,
+          "durationInFrames": 3
+        },
+        {
+          "text": "don't",
+          "startFrame": 170,
+          "durationInFrames": 10
+        },
+        {
+          "text": "need",
+          "startFrame": 181,
+          "durationInFrames": 11
+        },
+        {
+          "text": "an",
+          "startFrame": 193,
+          "durationInFrames": 7
+        },
+        {
+          "text": "arbitrary",
+          "startFrame": 202,
+          "durationInFrames": 18
+        },
+        {
+          "text": "number",
+          "startFrame": 222,
+          "durationInFrames": 10
+        }
+      ]
+    },
+    {
+      "startFrame": 240,
+      "durationInFrames": 55,
+      "text": "to create an abundant life.",
+      "words": [
+        {
+          "text": "to",
+          "startFrame": 240,
+          "durationInFrames": 3
+        },
+        {
+          "text": "create",
+          "startFrame": 245,
+          "durationInFrames": 15
+        },
+        {
+          "text": "an",
+          "startFrame": 265,
+          "durationInFrames": 3
+        },
+        {
+          "text": "abundant",
+          "startFrame": 268,
+          "durationInFrames": 15
+        },
+        {
+          "text": "life.",
+          "startFrame": 284,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "startFrame": 325,
+      "durationInFrames": 61,
+      "text": "A number on a screen is",
+      "words": [
+        {
+          "text": "A",
+          "startFrame": 325,
+          "durationInFrames": 3
+        },
+        {
+          "text": "number",
+          "startFrame": 330,
+          "durationInFrames": 10
+        },
+        {
+          "text": "on",
+          "startFrame": 348,
+          "durationInFrames": 3
+        },
+        {
+          "text": "a",
+          "startFrame": 352,
+          "durationInFrames": 2
+        },
+        {
+          "text": "screen",
+          "startFrame": 357,
+          "durationInFrames": 14
+        },
+        {
+          "text": "is",
+          "startFrame": 380,
+          "durationInFrames": 6
+        }
+      ]
+    },
+    {
+      "startFrame": 388,
+      "durationInFrames": 51,
+      "text": "just paper and digits.",
+      "words": [
+        {
+          "text": "just",
+          "startFrame": 388,
+          "durationInFrames": 7
+        },
+        {
+          "text": "paper",
+          "startFrame": 397,
+          "durationInFrames": 12
+        },
+        {
+          "text": "and",
+          "startFrame": 417,
+          "durationInFrames": 3
+        },
+        {
+          "text": "digits.",
+          "startFrame": 423,
+          "durationInFrames": 16
+        }
+      ]
+    },
+    {
+      "startFrame": 462,
+      "durationInFrames": 76,
+      "text": "Your nervous system doesn't connect with",
+      "words": [
+        {
+          "text": "Your",
+          "startFrame": 462,
+          "durationInFrames": 5
+        },
+        {
+          "text": "nervous",
+          "startFrame": 469,
+          "durationInFrames": 10
+        },
+        {
+          "text": "system",
+          "startFrame": 480,
+          "durationInFrames": 11
+        },
+        {
+          "text": "doesn't",
+          "startFrame": 500,
+          "durationInFrames": 12
+        },
+        {
+          "text": "connect",
+          "startFrame": 513,
+          "durationInFrames": 14
+        },
+        {
+          "text": "with",
+          "startFrame": 532,
+          "durationInFrames": 6
+        }
+      ]
+    },
+    {
+      "startFrame": 539,
+      "durationInFrames": 72,
+      "text": "zeroes... it connects with safety.",
+      "words": [
+        {
+          "text": "zeroes...",
+          "startFrame": 539,
+          "durationInFrames": 18
+        },
+        {
+          "text": "it",
+          "startFrame": 577,
+          "durationInFrames": 3
+        },
+        {
+          "text": "connects",
+          "startFrame": 580,
+          "durationInFrames": 10
+        },
+        {
+          "text": "with",
+          "startFrame": 591,
+          "durationInFrames": 4
+        },
+        {
+          "text": "safety.",
+          "startFrame": 598,
+          "durationInFrames": 13
+        }
+      ]
+    },
+    {
+      "startFrame": 632,
+      "durationInFrames": 37,
+      "text": "It connects with ease.",
+      "words": [
+        {
+          "text": "It",
+          "startFrame": 632,
+          "durationInFrames": 3
+        },
+        {
+          "text": "connects",
+          "startFrame": 636,
+          "durationInFrames": 11
+        },
+        {
+          "text": "with",
+          "startFrame": 647,
+          "durationInFrames": 4
+        },
+        {
+          "text": "ease.",
+          "startFrame": 656,
+          "durationInFrames": 13
+        }
+      ]
+    },
+    {
+      "startFrame": 689,
+      "durationInFrames": 43,
+      "text": "It connects with how your life",
+      "words": [
+        {
+          "text": "It",
+          "startFrame": 689,
+          "durationInFrames": 3
+        },
+        {
+          "text": "connects",
+          "startFrame": 693,
+          "durationInFrames": 11
+        },
+        {
+          "text": "with",
+          "startFrame": 705,
+          "durationInFrames": 5
+        },
+        {
+          "text": "how",
+          "startFrame": 711,
+          "durationInFrames": 7
+        },
+        {
+          "text": "your",
+          "startFrame": 719,
+          "durationInFrames": 3
+        },
+        {
+          "text": "life",
+          "startFrame": 723,
+          "durationInFrames": 9
+        }
+      ]
+    },
+    {
+      "startFrame": 740,
+      "durationInFrames": 55,
+      "text": "actually feels when you wake up",
+      "words": [
+        {
+          "text": "actually",
+          "startFrame": 740,
+          "durationInFrames": 15
+        },
+        {
+          "text": "feels",
+          "startFrame": 757,
+          "durationInFrames": 14
+        },
+        {
+          "text": "when",
+          "startFrame": 777,
+          "durationInFrames": 3
+        },
+        {
+          "text": "you",
+          "startFrame": 781,
+          "durationInFrames": 3
+        },
+        {
+          "text": "wake",
+          "startFrame": 784,
+          "durationInFrames": 6
+        },
+        {
+          "text": "up",
+          "startFrame": 791,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 795,
+      "durationInFrames": 16,
+      "text": "in the morning.",
+      "words": [
+        {
+          "text": "in",
+          "startFrame": 795,
+          "durationInFrames": 3
+        },
+        {
+          "text": "the",
+          "startFrame": 798,
+          "durationInFrames": 2
+        },
+        {
+          "text": "morning.",
+          "startFrame": 801,
+          "durationInFrames": 10
+        }
+      ]
+    }
+  ],
+  "scene-3": [
+    {
+      "startFrame": 5,
+      "durationInFrames": 55,
+      "text": "Think about what you're really asking",
+      "words": [
+        {
+          "text": "Think",
+          "startFrame": 5,
+          "durationInFrames": 6
+        },
+        {
+          "text": "about",
+          "startFrame": 12,
+          "durationInFrames": 9
+        },
+        {
+          "text": "what",
+          "startFrame": 22,
+          "durationInFrames": 5
+        },
+        {
+          "text": "you're",
+          "startFrame": 28,
+          "durationInFrames": 5
+        },
+        {
+          "text": "really",
+          "startFrame": 34,
+          "durationInFrames": 10
+        },
+        {
+          "text": "asking",
+          "startFrame": 47,
+          "durationInFrames": 13
+        }
+      ]
+    },
+    {
+      "startFrame": 61,
+      "durationInFrames": 40,
+      "text": "for when you say you want",
+      "words": [
+        {
+          "text": "for",
+          "startFrame": 61,
+          "durationInFrames": 8
+        },
+        {
+          "text": "when",
+          "startFrame": 74,
+          "durationInFrames": 5
+        },
+        {
+          "text": "you",
+          "startFrame": 80,
+          "durationInFrames": 2
+        },
+        {
+          "text": "say",
+          "startFrame": 84,
+          "durationInFrames": 6
+        },
+        {
+          "text": "you",
+          "startFrame": 90,
+          "durationInFrames": 3
+        },
+        {
+          "text": "want",
+          "startFrame": 94,
+          "durationInFrames": 7
+        }
+      ]
+    },
+    {
+      "startFrame": 101,
+      "durationInFrames": 74,
+      "text": "more money. Maybe it isn't a",
+      "words": [
+        {
+          "text": "more",
+          "startFrame": 101,
+          "durationInFrames": 6
+        },
+        {
+          "text": "money.",
+          "startFrame": 108,
+          "durationInFrames": 10
+        },
+        {
+          "text": "Maybe",
+          "startFrame": 153,
+          "durationInFrames": 7
+        },
+        {
+          "text": "it",
+          "startFrame": 161,
+          "durationInFrames": 2
+        },
+        {
+          "text": "isn't",
+          "startFrame": 165,
+          "durationInFrames": 7
+        },
+        {
+          "text": "a",
+          "startFrame": 173,
+          "durationInFrames": 2
+        }
+      ]
+    },
+    {
+      "startFrame": 177,
+      "durationInFrames": 52,
+      "text": "giant pile of cash sitting in",
+      "words": [
+        {
+          "text": "giant",
+          "startFrame": 177,
+          "durationInFrames": 9
+        },
+        {
+          "text": "pile",
+          "startFrame": 187,
+          "durationInFrames": 7
+        },
+        {
+          "text": "of",
+          "startFrame": 194,
+          "durationInFrames": 4
+        },
+        {
+          "text": "cash",
+          "startFrame": 200,
+          "durationInFrames": 13
+        },
+        {
+          "text": "sitting",
+          "startFrame": 220,
+          "durationInFrames": 6
+        },
+        {
+          "text": "in",
+          "startFrame": 227,
+          "durationInFrames": 2
+        }
+      ]
+    },
+    {
+      "startFrame": 230,
+      "durationInFrames": 64,
+      "text": "a vault. Maybe it's a steady,",
+      "words": [
+        {
+          "text": "a",
+          "startFrame": 230,
+          "durationInFrames": 1
+        },
+        {
+          "text": "vault.",
+          "startFrame": 233,
+          "durationInFrames": 11
+        },
+        {
+          "text": "Maybe",
+          "startFrame": 262,
+          "durationInFrames": 9
+        },
+        {
+          "text": "it's",
+          "startFrame": 272,
+          "durationInFrames": 5
+        },
+        {
+          "text": "a",
+          "startFrame": 278,
+          "durationInFrames": 2
+        },
+        {
+          "text": "steady,",
+          "startFrame": 283,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "startFrame": 304,
+      "durationInFrames": 96,
+      "text": "peaceful rhythm. Four or five meaningful",
+      "words": [
+        {
+          "text": "peaceful",
+          "startFrame": 304,
+          "durationInFrames": 16
+        },
+        {
+          "text": "rhythm.",
+          "startFrame": 321,
+          "durationInFrames": 12
+        },
+        {
+          "text": "Four",
+          "startFrame": 360,
+          "durationInFrames": 9
+        },
+        {
+          "text": "or",
+          "startFrame": 370,
+          "durationInFrames": 4
+        },
+        {
+          "text": "five",
+          "startFrame": 376,
+          "durationInFrames": 10
+        },
+        {
+          "text": "meaningful",
+          "startFrame": 388,
+          "durationInFrames": 12
+        }
+      ]
+    },
+    {
+      "startFrame": 402,
+      "durationInFrames": 76,
+      "text": "clients who value your work, creating",
+      "words": [
+        {
+          "text": "clients",
+          "startFrame": 402,
+          "durationInFrames": 16
+        },
+        {
+          "text": "who",
+          "startFrame": 419,
+          "durationInFrames": 4
+        },
+        {
+          "text": "value",
+          "startFrame": 424,
+          "durationInFrames": 13
+        },
+        {
+          "text": "your",
+          "startFrame": 438,
+          "durationInFrames": 4
+        },
+        {
+          "text": "work,",
+          "startFrame": 443,
+          "durationInFrames": 10
+        },
+        {
+          "text": "creating",
+          "startFrame": 467,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "startFrame": 479,
+      "durationInFrames": 79,
+      "text": "a continuous, reliable flow of income.",
+      "words": [
+        {
+          "text": "a",
+          "startFrame": 479,
+          "durationInFrames": 1
+        },
+        {
+          "text": "continuous,",
+          "startFrame": 481,
+          "durationInFrames": 23
+        },
+        {
+          "text": "reliable",
+          "startFrame": 509,
+          "durationInFrames": 19
+        },
+        {
+          "text": "flow",
+          "startFrame": 530,
+          "durationInFrames": 8
+        },
+        {
+          "text": "of",
+          "startFrame": 539,
+          "durationInFrames": 3
+        },
+        {
+          "text": "income.",
+          "startFrame": 543,
+          "durationInFrames": 15
+        }
+      ]
+    },
+    {
+      "startFrame": 585,
+      "durationInFrames": 54,
+      "text": "A small, trusted team of two",
+      "words": [
+        {
+          "text": "A",
+          "startFrame": 585,
+          "durationInFrames": 4
+        },
+        {
+          "text": "small,",
+          "startFrame": 590,
+          "durationInFrames": 10
+        },
+        {
+          "text": "trusted",
+          "startFrame": 603,
+          "durationInFrames": 13
+        },
+        {
+          "text": "team",
+          "startFrame": 618,
+          "durationInFrames": 10
+        },
+        {
+          "text": "of",
+          "startFrame": 629,
+          "durationInFrames": 3
+        },
+        {
+          "text": "two",
+          "startFrame": 634,
+          "durationInFrames": 5
+        }
+      ]
+    },
+    {
+      "startFrame": 640,
+      "durationInFrames": 41,
+      "text": "or three people beside you...",
+      "words": [
+        {
+          "text": "or",
+          "startFrame": 640,
+          "durationInFrames": 3
+        },
+        {
+          "text": "three",
+          "startFrame": 644,
+          "durationInFrames": 6
+        },
+        {
+          "text": "people",
+          "startFrame": 652,
+          "durationInFrames": 8
+        },
+        {
+          "text": "beside",
+          "startFrame": 661,
+          "durationInFrames": 15
+        },
+        {
+          "text": "you...",
+          "startFrame": 677,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 695,
+      "durationInFrames": 82,
+      "text": "sharing the workload, growing together, so",
+      "words": [
+        {
+          "text": "sharing",
+          "startFrame": 695,
+          "durationInFrames": 11
+        },
+        {
+          "text": "the",
+          "startFrame": 706,
+          "durationInFrames": 3
+        },
+        {
+          "text": "workload,",
+          "startFrame": 710,
+          "durationInFrames": 17
+        },
+        {
+          "text": "growing",
+          "startFrame": 736,
+          "durationInFrames": 11
+        },
+        {
+          "text": "together,",
+          "startFrame": 748,
+          "durationInFrames": 11
+        },
+        {
+          "text": "so",
+          "startFrame": 773,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 777,
+      "durationInFrames": 58,
+      "text": "you're no longer trading every waking",
+      "words": [
+        {
+          "text": "you're",
+          "startFrame": 777,
+          "durationInFrames": 3
+        },
+        {
+          "text": "no",
+          "startFrame": 781,
+          "durationInFrames": 5
+        },
+        {
+          "text": "longer",
+          "startFrame": 787,
+          "durationInFrames": 11
+        },
+        {
+          "text": "trading",
+          "startFrame": 799,
+          "durationInFrames": 13
+        },
+        {
+          "text": "every",
+          "startFrame": 814,
+          "durationInFrames": 7
+        },
+        {
+          "text": "waking",
+          "startFrame": 824,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "startFrame": 838,
+      "durationInFrames": 37,
+      "text": "hour of your life just to",
+      "words": [
+        {
+          "text": "hour",
+          "startFrame": 838,
+          "durationInFrames": 5
+        },
+        {
+          "text": "of",
+          "startFrame": 844,
+          "durationInFrames": 4
+        },
+        {
+          "text": "your",
+          "startFrame": 849,
+          "durationInFrames": 2
+        },
+        {
+          "text": "life",
+          "startFrame": 852,
+          "durationInFrames": 10
+        },
+        {
+          "text": "just",
+          "startFrame": 865,
+          "durationInFrames": 6
+        },
+        {
+          "text": "to",
+          "startFrame": 871,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 876,
+      "durationInFrames": 21,
+      "text": "stay afloat.",
+      "words": [
+        {
+          "text": "stay",
+          "startFrame": 876,
+          "durationInFrames": 5
+        },
+        {
+          "text": "afloat.",
+          "startFrame": 882,
+          "durationInFrames": 15
+        }
+      ]
+    }
+  ],
+  "scene-4": [
+    {
+      "startFrame": 4,
+      "durationInFrames": 28,
+      "text": "And beneath that...",
+      "words": [
+        {
+          "text": "And",
+          "startFrame": 4,
+          "durationInFrames": 5
+        },
+        {
+          "text": "beneath",
+          "startFrame": 9,
+          "durationInFrames": 11
+        },
+        {
+          "text": "that...",
+          "startFrame": 21,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "startFrame": 79,
+      "durationInFrames": 43,
+      "text": "there's something even simpler.",
+      "words": [
+        {
+          "text": "there's",
+          "startFrame": 79,
+          "durationInFrames": 5
+        },
+        {
+          "text": "something",
+          "startFrame": 85,
+          "durationInFrames": 11
+        },
+        {
+          "text": "even",
+          "startFrame": 97,
+          "durationInFrames": 8
+        },
+        {
+          "text": "simpler.",
+          "startFrame": 107,
+          "durationInFrames": 15
+        }
+      ]
+    },
+    {
+      "startFrame": 175,
+      "durationInFrames": 35,
+      "text": "You want to know that your",
+      "words": [
+        {
+          "text": "You",
+          "startFrame": 175,
+          "durationInFrames": 3
+        },
+        {
+          "text": "want",
+          "startFrame": 179,
+          "durationInFrames": 6
+        },
+        {
+          "text": "to",
+          "startFrame": 186,
+          "durationInFrames": 4
+        },
+        {
+          "text": "know",
+          "startFrame": 191,
+          "durationInFrames": 9
+        },
+        {
+          "text": "that",
+          "startFrame": 200,
+          "durationInFrames": 5
+        },
+        {
+          "text": "your",
+          "startFrame": 205,
+          "durationInFrames": 5
+        }
+      ]
+    },
+    {
+      "startFrame": 211,
+      "durationInFrames": 28,
+      "text": "family is safe.",
+      "words": [
+        {
+          "text": "family",
+          "startFrame": 211,
+          "durationInFrames": 11
+        },
+        {
+          "text": "is",
+          "startFrame": 223,
+          "durationInFrames": 4
+        },
+        {
+          "text": "safe.",
+          "startFrame": 229,
+          "durationInFrames": 10
+        }
+      ]
+    },
+    {
+      "startFrame": 266,
+      "durationInFrames": 53,
+      "text": "That their health and wellbeing are",
+      "words": [
+        {
+          "text": "That",
+          "startFrame": 266,
+          "durationInFrames": 4
+        },
+        {
+          "text": "their",
+          "startFrame": 270,
+          "durationInFrames": 5
+        },
+        {
+          "text": "health",
+          "startFrame": 276,
+          "durationInFrames": 15
+        },
+        {
+          "text": "and",
+          "startFrame": 292,
+          "durationInFrames": 3
+        },
+        {
+          "text": "wellbeing",
+          "startFrame": 296,
+          "durationInFrames": 18
+        },
+        {
+          "text": "are",
+          "startFrame": 315,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 320,
+      "durationInFrames": 83,
+      "text": "protected. You want to live comfortably",
+      "words": [
+        {
+          "text": "protected.",
+          "startFrame": 320,
+          "durationInFrames": 18
+        },
+        {
+          "text": "You",
+          "startFrame": 368,
+          "durationInFrames": 2
+        },
+        {
+          "text": "want",
+          "startFrame": 370,
+          "durationInFrames": 5
+        },
+        {
+          "text": "to",
+          "startFrame": 376,
+          "durationInFrames": 3
+        },
+        {
+          "text": "live",
+          "startFrame": 379,
+          "durationInFrames": 5
+        },
+        {
+          "text": "comfortably",
+          "startFrame": 386,
+          "durationInFrames": 17
+        }
+      ]
+    },
+    {
+      "startFrame": 403,
+      "durationInFrames": 56,
+      "text": "without checking the price of every",
+      "words": [
+        {
+          "text": "without",
+          "startFrame": 403,
+          "durationInFrames": 9
+        },
+        {
+          "text": "checking",
+          "startFrame": 413,
+          "durationInFrames": 9
+        },
+        {
+          "text": "the",
+          "startFrame": 422,
+          "durationInFrames": 3
+        },
+        {
+          "text": "price",
+          "startFrame": 426,
+          "durationInFrames": 10
+        },
+        {
+          "text": "of",
+          "startFrame": 437,
+          "durationInFrames": 6
+        },
+        {
+          "text": "every",
+          "startFrame": 446,
+          "durationInFrames": 13
+        }
+      ]
+    },
+    {
+      "startFrame": 461,
+      "durationInFrames": 96,
+      "text": "small joy. You want the quiet",
+      "words": [
+        {
+          "text": "small",
+          "startFrame": 461,
+          "durationInFrames": 11
+        },
+        {
+          "text": "joy.",
+          "startFrame": 474,
+          "durationInFrames": 12
+        },
+        {
+          "text": "You",
+          "startFrame": 527,
+          "durationInFrames": 3
+        },
+        {
+          "text": "want",
+          "startFrame": 530,
+          "durationInFrames": 6
+        },
+        {
+          "text": "the",
+          "startFrame": 536,
+          "durationInFrames": 4
+        },
+        {
+          "text": "quiet",
+          "startFrame": 543,
+          "durationInFrames": 14
+        }
+      ]
+    },
+    {
+      "startFrame": 560,
+      "durationInFrames": 49,
+      "text": "strength to help someone in need",
+      "words": [
+        {
+          "text": "strength",
+          "startFrame": 560,
+          "durationInFrames": 15
+        },
+        {
+          "text": "to",
+          "startFrame": 576,
+          "durationInFrames": 3
+        },
+        {
+          "text": "help",
+          "startFrame": 580,
+          "durationInFrames": 6
+        },
+        {
+          "text": "someone",
+          "startFrame": 588,
+          "durationInFrames": 7
+        },
+        {
+          "text": "in",
+          "startFrame": 596,
+          "durationInFrames": 3
+        },
+        {
+          "text": "need",
+          "startFrame": 600,
+          "durationInFrames": 9
+        }
+      ]
+    },
+    {
+      "startFrame": 610,
+      "durationInFrames": 30,
+      "text": "without hesitating.",
+      "words": [
+        {
+          "text": "without",
+          "startFrame": 610,
+          "durationInFrames": 10
+        },
+        {
+          "text": "hesitating.",
+          "startFrame": 621,
+          "durationInFrames": 19
+        }
+      ]
+    }
+  ],
+  "scene-5": [
+    {
+      "startFrame": 4,
+      "durationInFrames": 36,
+      "text": "And you want to know that",
+      "words": [
+        {
+          "text": "And",
+          "startFrame": 4,
+          "durationInFrames": 4
+        },
+        {
+          "text": "you",
+          "startFrame": 9,
+          "durationInFrames": 2
+        },
+        {
+          "text": "want",
+          "startFrame": 12,
+          "durationInFrames": 7
+        },
+        {
+          "text": "to",
+          "startFrame": 20,
+          "durationInFrames": 3
+        },
+        {
+          "text": "know",
+          "startFrame": 25,
+          "durationInFrames": 9
+        },
+        {
+          "text": "that",
+          "startFrame": 35,
+          "durationInFrames": 5
+        }
+      ]
+    },
+    {
+      "startFrame": 43,
+      "durationInFrames": 74,
+      "text": "one day... in your early fifties...",
+      "words": [
+        {
+          "text": "one",
+          "startFrame": 43,
+          "durationInFrames": 6
+        },
+        {
+          "text": "day...",
+          "startFrame": 50,
+          "durationInFrames": 8
+        },
+        {
+          "text": "in",
+          "startFrame": 80,
+          "durationInFrames": 3
+        },
+        {
+          "text": "your",
+          "startFrame": 83,
+          "durationInFrames": 4
+        },
+        {
+          "text": "early",
+          "startFrame": 89,
+          "durationInFrames": 9
+        },
+        {
+          "text": "fifties...",
+          "startFrame": 99,
+          "durationInFrames": 18
+        }
+      ]
+    },
+    {
+      "startFrame": 138,
+      "durationInFrames": 65,
+      "text": "work becomes a choice, not a",
+      "words": [
+        {
+          "text": "work",
+          "startFrame": 138,
+          "durationInFrames": 6
+        },
+        {
+          "text": "becomes",
+          "startFrame": 145,
+          "durationInFrames": 16
+        },
+        {
+          "text": "a",
+          "startFrame": 162,
+          "durationInFrames": 3
+        },
+        {
+          "text": "choice,",
+          "startFrame": 167,
+          "durationInFrames": 13
+        },
+        {
+          "text": "not",
+          "startFrame": 195,
+          "durationInFrames": 5
+        },
+        {
+          "text": "a",
+          "startFrame": 201,
+          "durationInFrames": 2
+        }
+      ]
+    },
+    {
+      "startFrame": 204,
+      "durationInFrames": 127,
+      "text": "survival requirement. That steady, dependable income",
+      "words": [
+        {
+          "text": "survival",
+          "startFrame": 204,
+          "durationInFrames": 14
+        },
+        {
+          "text": "requirement.",
+          "startFrame": 219,
+          "durationInFrames": 19
+        },
+        {
+          "text": "That",
+          "startFrame": 273,
+          "durationInFrames": 7
+        },
+        {
+          "text": "steady,",
+          "startFrame": 282,
+          "durationInFrames": 10
+        },
+        {
+          "text": "dependable",
+          "startFrame": 295,
+          "durationInFrames": 18
+        },
+        {
+          "text": "income",
+          "startFrame": 315,
+          "durationInFrames": 16
+        }
+      ]
+    },
+    {
+      "startFrame": 333,
+      "durationInFrames": 68,
+      "text": "carries you forward while you finally",
+      "words": [
+        {
+          "text": "carries",
+          "startFrame": 333,
+          "durationInFrames": 11
+        },
+        {
+          "text": "you",
+          "startFrame": 344,
+          "durationInFrames": 5
+        },
+        {
+          "text": "forward",
+          "startFrame": 350,
+          "durationInFrames": 13
+        },
+        {
+          "text": "while",
+          "startFrame": 374,
+          "durationInFrames": 6
+        },
+        {
+          "text": "you",
+          "startFrame": 380,
+          "durationInFrames": 4
+        },
+        {
+          "text": "finally",
+          "startFrame": 386,
+          "durationInFrames": 15
+        }
+      ]
+    },
+    {
+      "startFrame": 409,
+      "durationInFrames": 47,
+      "text": "slow down and breathe.",
+      "words": [
+        {
+          "text": "slow",
+          "startFrame": 409,
+          "durationInFrames": 8
+        },
+        {
+          "text": "down",
+          "startFrame": 418,
+          "durationInFrames": 12
+        },
+        {
+          "text": "and",
+          "startFrame": 437,
+          "durationInFrames": 4
+        },
+        {
+          "text": "breathe.",
+          "startFrame": 442,
+          "durationInFrames": 14
+        }
+      ]
+    }
+  ],
+  "scene-6": [
+    {
+      "startFrame": 5,
+      "durationInFrames": 33,
+      "text": "If that is your vision...",
+      "words": [
+        {
+          "text": "If",
+          "startFrame": 5,
+          "durationInFrames": 5
+        },
+        {
+          "text": "that",
+          "startFrame": 11,
+          "durationInFrames": 6
+        },
+        {
+          "text": "is",
+          "startFrame": 18,
+          "durationInFrames": 3
+        },
+        {
+          "text": "your",
+          "startFrame": 21,
+          "durationInFrames": 4
+        },
+        {
+          "text": "vision...",
+          "startFrame": 26,
+          "durationInFrames": 12
+        }
+      ]
+    },
+    {
+      "startFrame": 56,
+      "durationInFrames": 40,
+      "text": "you are not confused.",
+      "words": [
+        {
+          "text": "you",
+          "startFrame": 56,
+          "durationInFrames": 3
+        },
+        {
+          "text": "are",
+          "startFrame": 59,
+          "durationInFrames": 4
+        },
+        {
+          "text": "not",
+          "startFrame": 66,
+          "durationInFrames": 7
+        },
+        {
+          "text": "confused.",
+          "startFrame": 75,
+          "durationInFrames": 21
+        }
+      ]
+    },
+    {
+      "startFrame": 110,
+      "durationInFrames": 56,
+      "text": "You are actually clearer than almost",
+      "words": [
+        {
+          "text": "You",
+          "startFrame": 110,
+          "durationInFrames": 2
+        },
+        {
+          "text": "are",
+          "startFrame": 113,
+          "durationInFrames": 5
+        },
+        {
+          "text": "actually",
+          "startFrame": 121,
+          "durationInFrames": 12
+        },
+        {
+          "text": "clearer",
+          "startFrame": 135,
+          "durationInFrames": 10
+        },
+        {
+          "text": "than",
+          "startFrame": 146,
+          "durationInFrames": 4
+        },
+        {
+          "text": "almost",
+          "startFrame": 152,
+          "durationInFrames": 14
+        }
+      ]
+    },
+    {
+      "startFrame": 168,
+      "durationInFrames": 64,
+      "text": "anyone chasing a random milestone.",
+      "words": [
+        {
+          "text": "anyone",
+          "startFrame": 168,
+          "durationInFrames": 13
+        },
+        {
+          "text": "chasing",
+          "startFrame": 183,
+          "durationInFrames": 10
+        },
+        {
+          "text": "a",
+          "startFrame": 195,
+          "durationInFrames": 2
+        },
+        {
+          "text": "random",
+          "startFrame": 199,
+          "durationInFrames": 11
+        },
+        {
+          "text": "milestone.",
+          "startFrame": 210,
+          "durationInFrames": 22
+        }
+      ]
+    },
+    {
+      "startFrame": 265,
+      "durationInFrames": 62,
+      "text": "When you say, \"I always have",
+      "words": [
+        {
+          "text": "When",
+          "startFrame": 265,
+          "durationInFrames": 5
+        },
+        {
+          "text": "you",
+          "startFrame": 271,
+          "durationInFrames": 5
+        },
+        {
+          "text": "say,",
+          "startFrame": 278,
+          "durationInFrames": 8
+        },
+        {
+          "text": "\"I",
+          "startFrame": 298,
+          "durationInFrames": 9
+        },
+        {
+          "text": "always",
+          "startFrame": 310,
+          "durationInFrames": 10
+        },
+        {
+          "text": "have",
+          "startFrame": 321,
+          "durationInFrames": 6
+        }
+      ]
+    },
+    {
+      "startFrame": 328,
+      "durationInFrames": 23,
+      "text": "more than enough.",
+      "words": [
+        {
+          "text": "more",
+          "startFrame": 328,
+          "durationInFrames": 5
+        },
+        {
+          "text": "than",
+          "startFrame": 333,
+          "durationInFrames": 5
+        },
+        {
+          "text": "enough.",
+          "startFrame": 339,
+          "durationInFrames": 12
+        }
+      ]
+    },
+    {
+      "startFrame": 364,
+      "durationInFrames": 54,
+      "text": "I am supported, my family is",
+      "words": [
+        {
+          "text": "I",
+          "startFrame": 364,
+          "durationInFrames": 2
+        },
+        {
+          "text": "am",
+          "startFrame": 367,
+          "durationInFrames": 3
+        },
+        {
+          "text": "supported,",
+          "startFrame": 372,
+          "durationInFrames": 18
+        },
+        {
+          "text": "my",
+          "startFrame": 397,
+          "durationInFrames": 4
+        },
+        {
+          "text": "family",
+          "startFrame": 404,
+          "durationInFrames": 8
+        },
+        {
+          "text": "is",
+          "startFrame": 413,
+          "durationInFrames": 5
+        }
+      ]
+    },
+    {
+      "startFrame": 419,
+      "durationInFrames": 57,
+      "text": "cared for, and life is taking",
+      "words": [
+        {
+          "text": "cared",
+          "startFrame": 419,
+          "durationInFrames": 8
+        },
+        {
+          "text": "for,",
+          "startFrame": 429,
+          "durationInFrames": 7
+        },
+        {
+          "text": "and",
+          "startFrame": 446,
+          "durationInFrames": 4
+        },
+        {
+          "text": "life",
+          "startFrame": 451,
+          "durationInFrames": 10
+        },
+        {
+          "text": "is",
+          "startFrame": 462,
+          "durationInFrames": 4
+        },
+        {
+          "text": "taking",
+          "startFrame": 467,
+          "durationInFrames": 9
+        }
+      ]
+    },
+    {
+      "startFrame": 477,
+      "durationInFrames": 47,
+      "text": "me exactly where I need to",
+      "words": [
+        {
+          "text": "me",
+          "startFrame": 477,
+          "durationInFrames": 5
+        },
+        {
+          "text": "exactly",
+          "startFrame": 484,
+          "durationInFrames": 21
+        },
+        {
+          "text": "where",
+          "startFrame": 506,
+          "durationInFrames": 4
+        },
+        {
+          "text": "I",
+          "startFrame": 511,
+          "durationInFrames": 3
+        },
+        {
+          "text": "need",
+          "startFrame": 514,
+          "durationInFrames": 6
+        },
+        {
+          "text": "to",
+          "startFrame": 520,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 525,
+      "durationInFrames": 78,
+      "text": "go\"... you remove the ceiling you",
+      "words": [
+        {
+          "text": "go\"...",
+          "startFrame": 525,
+          "durationInFrames": 6
+        },
+        {
+          "text": "you",
+          "startFrame": 562,
+          "durationInFrames": 6
+        },
+        {
+          "text": "remove",
+          "startFrame": 569,
+          "durationInFrames": 12
+        },
+        {
+          "text": "the",
+          "startFrame": 581,
+          "durationInFrames": 5
+        },
+        {
+          "text": "ceiling",
+          "startFrame": 588,
+          "durationInFrames": 12
+        },
+        {
+          "text": "you",
+          "startFrame": 600,
+          "durationInFrames": 3
+        }
+      ]
+    },
+    {
+      "startFrame": 604,
+      "durationInFrames": 61,
+      "text": "might have accidentally built by guessing",
+      "words": [
+        {
+          "text": "might",
+          "startFrame": 604,
+          "durationInFrames": 5
+        },
+        {
+          "text": "have",
+          "startFrame": 609,
+          "durationInFrames": 4
+        },
+        {
+          "text": "accidentally",
+          "startFrame": 616,
+          "durationInFrames": 20
+        },
+        {
+          "text": "built",
+          "startFrame": 637,
+          "durationInFrames": 12
+        },
+        {
+          "text": "by",
+          "startFrame": 650,
+          "durationInFrames": 4
+        },
+        {
+          "text": "guessing",
+          "startFrame": 655,
+          "durationInFrames": 10
+        }
+      ]
+    },
+    {
+      "startFrame": 666,
+      "durationInFrames": 90,
+      "text": "a number. You choose the destination:",
+      "words": [
+        {
+          "text": "a",
+          "startFrame": 666,
+          "durationInFrames": 2
+        },
+        {
+          "text": "number.",
+          "startFrame": 669,
+          "durationInFrames": 11
+        },
+        {
+          "text": "You",
+          "startFrame": 712,
+          "durationInFrames": 6
+        },
+        {
+          "text": "choose",
+          "startFrame": 720,
+          "durationInFrames": 9
+        },
+        {
+          "text": "the",
+          "startFrame": 730,
+          "durationInFrames": 1
+        },
+        {
+          "text": "destination:",
+          "startFrame": 732,
+          "durationInFrames": 24
+        }
+      ]
+    },
+    {
+      "startFrame": 772,
+      "durationInFrames": 88,
+      "text": "peace, flow, freedom, and service.",
+      "words": [
+        {
+          "text": "peace,",
+          "startFrame": 772,
+          "durationInFrames": 13
+        },
+        {
+          "text": "flow,",
+          "startFrame": 795,
+          "durationInFrames": 13
+        },
+        {
+          "text": "freedom,",
+          "startFrame": 820,
+          "durationInFrames": 12
+        },
+        {
+          "text": "and",
+          "startFrame": 836,
+          "durationInFrames": 4
+        },
+        {
+          "text": "service.",
+          "startFrame": 843,
+          "durationInFrames": 17
+        }
+      ]
+    },
+    {
+      "startFrame": 873,
+      "durationInFrames": 57,
+      "text": "And you let life choreograph the",
+      "words": [
+        {
+          "text": "And",
+          "startFrame": 873,
+          "durationInFrames": 4
+        },
+        {
+          "text": "you",
+          "startFrame": 878,
+          "durationInFrames": 3
+        },
+        {
+          "text": "let",
+          "startFrame": 882,
+          "durationInFrames": 8
+        },
+        {
+          "text": "life",
+          "startFrame": 892,
+          "durationInFrames": 11
+        },
+        {
+          "text": "choreograph",
+          "startFrame": 904,
+          "durationInFrames": 23
+        },
+        {
+          "text": "the",
+          "startFrame": 927,
+          "durationInFrames": 3
+        }
+      ]
+    },
+    {
+      "startFrame": 931,
+      "durationInFrames": 56,
+      "text": "exact numbers that fulfill it.",
+      "words": [
+        {
+          "text": "exact",
+          "startFrame": 931,
+          "durationInFrames": 20
+        },
+        {
+          "text": "numbers",
+          "startFrame": 952,
+          "durationInFrames": 14
+        },
+        {
+          "text": "that",
+          "startFrame": 967,
+          "durationInFrames": 3
+        },
+        {
+          "text": "fulfill",
+          "startFrame": 971,
+          "durationInFrames": 11
+        },
+        {
+          "text": "it.",
+          "startFrame": 982,
+          "durationInFrames": 5
+        }
+      ]
+    }
+  ],
+  "scene-7": [
+    {
+      "startFrame": 4,
+      "durationInFrames": 67,
+      "text": "Surrendering the exact figure isn't passive.",
+      "words": [
+        {
+          "text": "Surrendering",
+          "startFrame": 4,
+          "durationInFrames": 15
+        },
+        {
+          "text": "the",
+          "startFrame": 20,
+          "durationInFrames": 2
+        },
+        {
+          "text": "exact",
+          "startFrame": 22,
+          "durationInFrames": 13
+        },
+        {
+          "text": "figure",
+          "startFrame": 37,
+          "durationInFrames": 8
+        },
+        {
+          "text": "isn't",
+          "startFrame": 47,
+          "durationInFrames": 6
+        },
+        {
+          "text": "passive.",
+          "startFrame": 55,
+          "durationInFrames": 16
+        }
+      ]
+    },
+    {
+      "startFrame": 80,
+      "durationInFrames": 44,
+      "text": "It doesn't mean sitting still and",
+      "words": [
+        {
+          "text": "It",
+          "startFrame": 80,
+          "durationInFrames": 1
+        },
+        {
+          "text": "doesn't",
+          "startFrame": 81,
+          "durationInFrames": 7
+        },
+        {
+          "text": "mean",
+          "startFrame": 89,
+          "durationInFrames": 7
+        },
+        {
+          "text": "sitting",
+          "startFrame": 97,
+          "durationInFrames": 9
+        },
+        {
+          "text": "still",
+          "startFrame": 108,
+          "durationInFrames": 12
+        },
+        {
+          "text": "and",
+          "startFrame": 120,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 125,
+      "durationInFrames": 33,
+      "text": "waiting for miracles.",
+      "words": [
+        {
+          "text": "waiting",
+          "startFrame": 125,
+          "durationInFrames": 9
+        },
+        {
+          "text": "for",
+          "startFrame": 134,
+          "durationInFrames": 4
+        },
+        {
+          "text": "miracles.",
+          "startFrame": 139,
+          "durationInFrames": 19
+        }
+      ]
+    },
+    {
+      "startFrame": 180,
+      "durationInFrames": 48,
+      "text": "It means showing up today with",
+      "words": [
+        {
+          "text": "It",
+          "startFrame": 180,
+          "durationInFrames": 3
+        },
+        {
+          "text": "means",
+          "startFrame": 184,
+          "durationInFrames": 8
+        },
+        {
+          "text": "showing",
+          "startFrame": 193,
+          "durationInFrames": 9
+        },
+        {
+          "text": "up",
+          "startFrame": 203,
+          "durationInFrames": 5
+        },
+        {
+          "text": "today",
+          "startFrame": 209,
+          "durationInFrames": 12
+        },
+        {
+          "text": "with",
+          "startFrame": 222,
+          "durationInFrames": 6
+        }
+      ]
+    },
+    {
+      "startFrame": 230,
+      "durationInFrames": 92,
+      "text": "calm certainty. Doing the meaningful work",
+      "words": [
+        {
+          "text": "calm",
+          "startFrame": 230,
+          "durationInFrames": 15
+        },
+        {
+          "text": "certainty.",
+          "startFrame": 247,
+          "durationInFrames": 18
+        },
+        {
+          "text": "Doing",
+          "startFrame": 282,
+          "durationInFrames": 7
+        },
+        {
+          "text": "the",
+          "startFrame": 289,
+          "durationInFrames": 3
+        },
+        {
+          "text": "meaningful",
+          "startFrame": 293,
+          "durationInFrames": 16
+        },
+        {
+          "text": "work",
+          "startFrame": 310,
+          "durationInFrames": 12
+        }
+      ]
+    },
+    {
+      "startFrame": 324,
+      "durationInFrames": 27,
+      "text": "right in front of you.",
+      "words": [
+        {
+          "text": "right",
+          "startFrame": 324,
+          "durationInFrames": 6
+        },
+        {
+          "text": "in",
+          "startFrame": 331,
+          "durationInFrames": 5
+        },
+        {
+          "text": "front",
+          "startFrame": 337,
+          "durationInFrames": 4
+        },
+        {
+          "text": "of",
+          "startFrame": 341,
+          "durationInFrames": 4
+        },
+        {
+          "text": "you.",
+          "startFrame": 346,
+          "durationInFrames": 5
+        }
+      ]
+    },
+    {
+      "startFrame": 366,
+      "durationInFrames": 78,
+      "text": "Building the systems, sending the proposals,",
+      "words": [
+        {
+          "text": "Building",
+          "startFrame": 366,
+          "durationInFrames": 8
+        },
+        {
+          "text": "the",
+          "startFrame": 374,
+          "durationInFrames": 3
+        },
+        {
+          "text": "systems,",
+          "startFrame": 380,
+          "durationInFrames": 18
+        },
+        {
+          "text": "sending",
+          "startFrame": 410,
+          "durationInFrames": 9
+        },
+        {
+          "text": "the",
+          "startFrame": 419,
+          "durationInFrames": 3
+        },
+        {
+          "text": "proposals,",
+          "startFrame": 422,
+          "durationInFrames": 22
+        }
+      ]
+    },
+    {
+      "startFrame": 456,
+      "durationInFrames": 60,
+      "text": "serving the people you already have...",
+      "words": [
+        {
+          "text": "serving",
+          "startFrame": 456,
+          "durationInFrames": 10
+        },
+        {
+          "text": "the",
+          "startFrame": 467,
+          "durationInFrames": 3
+        },
+        {
+          "text": "people",
+          "startFrame": 470,
+          "durationInFrames": 11
+        },
+        {
+          "text": "you",
+          "startFrame": 482,
+          "durationInFrames": 6
+        },
+        {
+          "text": "already",
+          "startFrame": 490,
+          "durationInFrames": 12
+        },
+        {
+          "text": "have...",
+          "startFrame": 504,
+          "durationInFrames": 12
+        }
+      ]
+    },
+    {
+      "startFrame": 533,
+      "durationInFrames": 64,
+      "text": "without the heavy anxiety of \"Am",
+      "words": [
+        {
+          "text": "without",
+          "startFrame": 533,
+          "durationInFrames": 11
+        },
+        {
+          "text": "the",
+          "startFrame": 545,
+          "durationInFrames": 4
+        },
+        {
+          "text": "heavy",
+          "startFrame": 550,
+          "durationInFrames": 7
+        },
+        {
+          "text": "anxiety",
+          "startFrame": 558,
+          "durationInFrames": 15
+        },
+        {
+          "text": "of",
+          "startFrame": 575,
+          "durationInFrames": 5
+        },
+        {
+          "text": "\"Am",
+          "startFrame": 590,
+          "durationInFrames": 7
+        }
+      ]
+    },
+    {
+      "startFrame": 599,
+      "durationInFrames": 58,
+      "text": "I behind?\" or \"How will this",
+      "words": [
+        {
+          "text": "I",
+          "startFrame": 599,
+          "durationInFrames": 1
+        },
+        {
+          "text": "behind?\"",
+          "startFrame": 601,
+          "durationInFrames": 18
+        },
+        {
+          "text": "or",
+          "startFrame": 623,
+          "durationInFrames": 5
+        },
+        {
+          "text": "\"How",
+          "startFrame": 639,
+          "durationInFrames": 7
+        },
+        {
+          "text": "will",
+          "startFrame": 647,
+          "durationInFrames": 3
+        },
+        {
+          "text": "this",
+          "startFrame": 650,
+          "durationInFrames": 7
+        }
+      ]
+    },
+    {
+      "startFrame": 659,
+      "durationInFrames": 61,
+      "text": "all add up?\" You are never",
+      "words": [
+        {
+          "text": "all",
+          "startFrame": 659,
+          "durationInFrames": 6
+        },
+        {
+          "text": "add",
+          "startFrame": 666,
+          "durationInFrames": 4
+        },
+        {
+          "text": "up?\"",
+          "startFrame": 672,
+          "durationInFrames": 7
+        },
+        {
+          "text": "You",
+          "startFrame": 704,
+          "durationInFrames": 3
+        },
+        {
+          "text": "are",
+          "startFrame": 707,
+          "durationInFrames": 4
+        },
+        {
+          "text": "never",
+          "startFrame": 713,
+          "durationInFrames": 7
+        }
+      ]
+    },
+    {
+      "startFrame": 721,
+      "durationInFrames": 59,
+      "text": "behind. You are building a life",
+      "words": [
+        {
+          "text": "behind.",
+          "startFrame": 721,
+          "durationInFrames": 18
+        },
+        {
+          "text": "You",
+          "startFrame": 750,
+          "durationInFrames": 3
+        },
+        {
+          "text": "are",
+          "startFrame": 753,
+          "durationInFrames": 4
+        },
+        {
+          "text": "building",
+          "startFrame": 758,
+          "durationInFrames": 9
+        },
+        {
+          "text": "a",
+          "startFrame": 768,
+          "durationInFrames": 2
+        },
+        {
+          "text": "life",
+          "startFrame": 771,
+          "durationInFrames": 9
+        }
+      ]
+    },
+    {
+      "startFrame": 781,
+      "durationInFrames": 53,
+      "text": "that holds you, instead of one",
+      "words": [
+        {
+          "text": "that",
+          "startFrame": 781,
+          "durationInFrames": 7
+        },
+        {
+          "text": "holds",
+          "startFrame": 789,
+          "durationInFrames": 10
+        },
+        {
+          "text": "you,",
+          "startFrame": 800,
+          "durationInFrames": 5
+        },
+        {
+          "text": "instead",
+          "startFrame": 813,
+          "durationInFrames": 10
+        },
+        {
+          "text": "of",
+          "startFrame": 823,
+          "durationInFrames": 4
+        },
+        {
+          "text": "one",
+          "startFrame": 830,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 834,
+      "durationInFrames": 25,
+      "text": "that drains you.",
+      "words": [
+        {
+          "text": "that",
+          "startFrame": 834,
+          "durationInFrames": 5
+        },
+        {
+          "text": "drains",
+          "startFrame": 840,
+          "durationInFrames": 12
+        },
+        {
+          "text": "you.",
+          "startFrame": 854,
+          "durationInFrames": 5
+        }
+      ]
+    }
+  ],
+  "scene-8": [
+    {
+      "startFrame": 3,
+      "durationInFrames": 30,
+      "text": "So if you don't know your",
+      "words": [
+        {
+          "text": "So",
+          "startFrame": 3,
+          "durationInFrames": 4
+        },
+        {
+          "text": "if",
+          "startFrame": 8,
+          "durationInFrames": 3
+        },
+        {
+          "text": "you",
+          "startFrame": 11,
+          "durationInFrames": 3
+        },
+        {
+          "text": "don't",
+          "startFrame": 16,
+          "durationInFrames": 6
+        },
+        {
+          "text": "know",
+          "startFrame": 23,
+          "durationInFrames": 5
+        },
+        {
+          "text": "your",
+          "startFrame": 29,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 34,
+      "durationInFrames": 37,
+      "text": "magic number today...",
+      "words": [
+        {
+          "text": "magic",
+          "startFrame": 34,
+          "durationInFrames": 12
+        },
+        {
+          "text": "number",
+          "startFrame": 47,
+          "durationInFrames": 10
+        },
+        {
+          "text": "today...",
+          "startFrame": 58,
+          "durationInFrames": 13
+        }
+      ]
+    },
+    {
+      "startFrame": 113,
+      "durationInFrames": 31,
+      "text": "let that be okay.",
+      "words": [
+        {
+          "text": "let",
+          "startFrame": 113,
+          "durationInFrames": 6
+        },
+        {
+          "text": "that",
+          "startFrame": 120,
+          "durationInFrames": 5
+        },
+        {
+          "text": "be",
+          "startFrame": 126,
+          "durationInFrames": 3
+        },
+        {
+          "text": "okay.",
+          "startFrame": 131,
+          "durationInFrames": 13
+        }
+      ]
+    },
+    {
+      "startFrame": 196,
+      "durationInFrames": 53,
+      "text": "Hold the feeling of more than",
+      "words": [
+        {
+          "text": "Hold",
+          "startFrame": 196,
+          "durationInFrames": 9
+        },
+        {
+          "text": "the",
+          "startFrame": 206,
+          "durationInFrames": 4
+        },
+        {
+          "text": "feeling",
+          "startFrame": 211,
+          "durationInFrames": 19
+        },
+        {
+          "text": "of",
+          "startFrame": 231,
+          "durationInFrames": 6
+        },
+        {
+          "text": "more",
+          "startFrame": 238,
+          "durationInFrames": 7
+        },
+        {
+          "text": "than",
+          "startFrame": 245,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 250,
+      "durationInFrames": 83,
+      "text": "enough. Trust the rhythm you are",
+      "words": [
+        {
+          "text": "enough.",
+          "startFrame": 250,
+          "durationInFrames": 11
+        },
+        {
+          "text": "Trust",
+          "startFrame": 290,
+          "durationInFrames": 10
+        },
+        {
+          "text": "the",
+          "startFrame": 301,
+          "durationInFrames": 4
+        },
+        {
+          "text": "rhythm",
+          "startFrame": 306,
+          "durationInFrames": 12
+        },
+        {
+          "text": "you",
+          "startFrame": 325,
+          "durationInFrames": 3
+        },
+        {
+          "text": "are",
+          "startFrame": 329,
+          "durationInFrames": 4
+        }
+      ]
+    },
+    {
+      "startFrame": 334,
+      "durationInFrames": 121,
+      "text": "creating. Take the next honest step",
+      "words": [
+        {
+          "text": "creating.",
+          "startFrame": 334,
+          "durationInFrames": 18
+        },
+        {
+          "text": "Take",
+          "startFrame": 389,
+          "durationInFrames": 7
+        },
+        {
+          "text": "the",
+          "startFrame": 397,
+          "durationInFrames": 6
+        },
+        {
+          "text": "next",
+          "startFrame": 405,
+          "durationInFrames": 20
+        },
+        {
+          "text": "honest",
+          "startFrame": 426,
+          "durationInFrames": 11
+        },
+        {
+          "text": "step",
+          "startFrame": 440,
+          "durationInFrames": 15
+        }
+      ]
+    },
+    {
+      "startFrame": 456,
+      "durationInFrames": 21,
+      "text": "in front of you...",
+      "words": [
+        {
+          "text": "in",
+          "startFrame": 456,
+          "durationInFrames": 4
+        },
+        {
+          "text": "front",
+          "startFrame": 461,
+          "durationInFrames": 5
+        },
+        {
+          "text": "of",
+          "startFrame": 467,
+          "durationInFrames": 3
+        },
+        {
+          "text": "you...",
+          "startFrame": 471,
+          "durationInFrames": 6
+        }
+      ]
+    },
+    {
+      "startFrame": 517,
+      "durationInFrames": 53,
+      "text": "and allow life to surprise you",
+      "words": [
+        {
+          "text": "and",
+          "startFrame": 517,
+          "durationInFrames": 3
+        },
+        {
+          "text": "allow",
+          "startFrame": 521,
+          "durationInFrames": 10
+        },
+        {
+          "text": "life",
+          "startFrame": 532,
+          "durationInFrames": 8
+        },
+        {
+          "text": "to",
+          "startFrame": 540,
+          "durationInFrames": 4
+        },
+        {
+          "text": "surprise",
+          "startFrame": 545,
+          "durationInFrames": 17
+        },
+        {
+          "text": "you",
+          "startFrame": 564,
+          "durationInFrames": 6
+        }
+      ]
+    },
+    {
+      "startFrame": 580,
+      "durationInFrames": 63,
+      "text": "with how generously it meets you",
+      "words": [
+        {
+          "text": "with",
+          "startFrame": 580,
+          "durationInFrames": 4
+        },
+        {
+          "text": "how",
+          "startFrame": 585,
+          "durationInFrames": 7
+        },
+        {
+          "text": "generously",
+          "startFrame": 594,
+          "durationInFrames": 23
+        },
+        {
+          "text": "it",
+          "startFrame": 619,
+          "durationInFrames": 4
+        },
+        {
+          "text": "meets",
+          "startFrame": 625,
+          "durationInFrames": 9
+        },
+        {
+          "text": "you",
+          "startFrame": 636,
+          "durationInFrames": 7
+        }
+      ]
+    },
+    {
+      "startFrame": 645,
+      "durationInFrames": 18,
+      "text": "halfway.",
+      "words": [
+        {
+          "text": "halfway.",
+          "startFrame": 645,
+          "durationInFrames": 18
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "project": "Mirror of Soul - Manifesting Without a Magic Number",
+  "tts_settings": {
+    "model": "eleven_v3",
+    "stability": 0.45,
+    "similarity_boost": 0.75,
+    "style": 0.15
+  },
+  "scenes": [
+    {
+      "scene_number": 1,
+      "title": "The Magic Number Trap",
+      "image": "Notebook_and_tea_on_desk_90b2a9bd.png",
+      "tone": "Reflective, gentle, relatable. Invite the viewer in without pressure.",
+      "narration_v3": "[curious, gentle] Have you ever sat down to set a financial goal... and felt completely blank when people told you to pick an exact number? [measured] One million dollars. One crore. Five crore. We're told that if we don't write down a specific figure on a piece of paper, the universe won't know what to send us. [sighs] [softly] So we force a number. We stare at it. And deep down... it doesn't feel real. It just feels like pressure.",
+      "narration_v2": "Have you ever sat down to set a financial goal... and felt completely blank when people told you to pick an exact number? One million dollars. One crore. Five crore. We're told that if we don't write down a specific figure on a piece of paper, the universe won't know what to send us. So we force a number. We stare at it. And deep down... it doesn't feel real. It just feels like pressure."
+    },
+    {
+      "scene_number": 2,
+      "title": "Safety Over Digits",
+      "image": "Sunlight_reflecting_on_water_rip…_296d75bf.png",
+      "tone": "Calm, grounding, soothing.",
+      "narration_v3": "[calm, deliberate] Here is a quiet truth that very few manifestation teachers talk about... you don't need an arbitrary number to create an abundant life. [softly] A number on a screen is just paper and digits. Your nervous system doesn't connect with zeroes... it connects with safety. It connects with ease. It connects with how your life actually feels when you wake up in the morning.",
+      "narration_v2": "Here is a quiet truth that very few manifestation teachers talk about... you don't need an arbitrary number to create an abundant life. A number on a screen is just paper and digits. Your nervous system doesn't connect with zeroes... it connects with safety. It connects with ease. It connects with how your life actually feels when you wake up in the morning."
+    },
+    {
+      "scene_number": 3,
+      "title": "A Steady Rhythm and Lean Team",
+      "image": "Professionals_collaborating_arou…_30554453.png",
+      "tone": "Warm, encouraging, steady.",
+      "narration_v3": "[warm, steady] Think about what you're really asking for when you say you want more money. [thoughtful] Maybe it isn't a giant pile of cash sitting in a vault. Maybe it's a steady, peaceful rhythm. Four or five meaningful clients who value your work, creating a continuous, reliable flow of income. [calmly] A small, trusted team of two or three people beside you... sharing the workload, growing together, so you're no longer trading every waking hour of your life just to stay afloat.",
+      "narration_v2": "Think about what you're really asking for when you say you want more money. Maybe it isn't a giant pile of cash sitting in a vault. Maybe it's a steady, peaceful rhythm. Four or five meaningful clients who value your work, creating a continuous, reliable flow of income. A small, trusted team of two or three people beside you... sharing the workload, growing together, so you're no longer trading every waking hour of your life just to stay afloat."
+    },
+    {
+      "scene_number": 4,
+      "title": "Family, Comfort, and Generosity",
+      "image": "Family_walking_on_park_path_287aac73.png",
+      "tone": "Tender, heartfelt, reassuring.",
+      "narration_v3": "[softly, warm] And beneath that... there's something even simpler. [deliberate] You want to know that your family is safe. That their health and wellbeing are protected. You want to live comfortably without checking the price of every small joy. [earnest] You want the quiet strength to help someone in need without hesitating.",
+      "narration_v2": "And beneath that... there's something even simpler. You want to know that your family is safe. That their health and wellbeing are protected. You want to live comfortably without checking the price of every small joy. You want the quiet strength to help someone in need without hesitating."
+    },
+    {
+      "scene_number": 5,
+      "title": "Freedom in Your Fifties",
+      "image": "Person_reading_on_veranda_9b037716.png",
+      "tone": "Peaceful, unhurried, hopeful.",
+      "narration_v3": "[calm, unhurried] And you want to know that one day... in your early fifties... work becomes a choice, not a survival requirement. [warm, reflective] That steady, dependable income carries you forward while you finally slow down and breathe.",
+      "narration_v2": "And you want to know that one day... in your early fifties... work becomes a choice, not a survival requirement. That steady, dependable income carries you forward while you finally slow down and breathe."
+    },
+    {
+      "scene_number": 6,
+      "title": "Choosing the Destination, Not the Ceiling",
+      "image": "Path_leading_through_forest_a92e7871.png",
+      "tone": "Clear, affirming, expansive.",
+      "narration_v3": "[assured, warm] If that is your vision... you are not confused. You are actually clearer than almost anyone chasing a random milestone. [deliberate] When you say, \"I always have more than enough. I am supported, my family is cared for, and life is taking me exactly where I need to go\"... you remove the ceiling you might have accidentally built by guessing a number. [calmly] You choose the destination: peace, flow, freedom, and service. And you let life choreograph the exact numbers that fulfill it.",
+      "narration_v2": "If that is your vision... you are not confused. You are actually clearer than almost anyone chasing a random milestone. When you say, \"I always have more than enough. I am supported, my family is cared for, and life is taking me exactly where I need to go\"... you remove the ceiling you might have accidentally built by guessing a number. You choose the destination: peace, flow, freedom, and service. And you let life choreograph the exact numbers that fulfill it."
+    },
+    {
+      "scene_number": 7,
+      "title": "Grounded Action Without Catch-Up",
+      "image": "Hands_writing_in_journal_ed5afba7.png",
+      "tone": "Grounded, steady, empowering.",
+      "narration_v3": "[steady, clear] Surrendering the exact figure isn't passive. It doesn't mean sitting still and waiting for miracles. [measured] It means showing up today with calm certainty. Doing the meaningful work right in front of you. Building the systems, sending the proposals, serving the people you already have... without the heavy anxiety of \"Am I behind?\" or \"How will this all add up?\" [softly, firm] You are never behind. You are building a life that holds you, instead of one that drains you.",
+      "narration_v2": "Surrendering the exact figure isn't passive. It doesn't mean sitting still and waiting for miracles. It means showing up today with calm certainty. Doing the meaningful work right in front of you. Building the systems, sending the proposals, serving the people you already have... without the heavy anxiety of \"Am I behind?\" or \"How will this all add up?\" You are never behind. You are building a life that holds you, instead of one that drains you."
+    },
+    {
+      "scene_number": 8,
+      "title": "More Than Enough",
+      "image": "Sunrise_over_calm_lake_fda60f8f.png",
+      "tone": "Serene, uplifting, closing resonance.",
+      "narration_v3": "[warm, unhurried] So if you don't know your magic number today... let that be okay. [softly] Hold the feeling of more than enough. Trust the rhythm you are creating. Take the next honest step in front of you... [gentle pause] and allow life to surprise you with how generously it meets you halfway.",
+      "narration_v2": "So if you don't know your magic number today... let that be okay. Hold the feeling of more than enough. Trust the rhythm you are creating. Take the next honest step in front of you... and allow life to surprise you with how generously it meets you halfway."
+    }
+  ]
+}
